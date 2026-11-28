@@ -5,7 +5,7 @@
 // así que todo lo que necesita la app queda guardado localmente.
 // ============================================================
 
-const CACHE_VERSION = 'life-rpg-v16';
+const CACHE_VERSION = 'life-rpg-v17';
 const CACHE_NAME = CACHE_VERSION;
 
 const APP_SHELL = [
@@ -103,6 +103,7 @@ const APP_SHELL = [
     "js/storage.js",
     "js/story.js",
     "js/dlc-core.js",
+    "js/tab-alerts.js",
     "js/tabs.js",
     "js/trophies.js",
     "js/ui-feedback.js",

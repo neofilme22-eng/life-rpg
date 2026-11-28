@@ -23,6 +23,7 @@
                                 if (unlockedAny) {
                                     saveGame();
                                     renderTrophies();
+                                    updateTabAlerts();
                                 }
                             }
 

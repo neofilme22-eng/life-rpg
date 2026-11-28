@@ -165,6 +165,7 @@ function toggleStoryChapter(idx, chapterId) {
         saveGame();
         var badge = document.getElementById('story-new-' + idx + '-' + chapterId);
         if (badge) badge.remove();
+        updateTabAlerts();
     }
 }
 
@@ -299,6 +300,7 @@ function renderStory() {
 
     if (!player.dlcs || player.dlcs.length === 0) {
         root.innerHTML = '<div class="event-empty">Todavía no hay historias. Instala un DLC desde Configuración.</div>';
+        updateTabAlerts();
         return;
     }
 
@@ -315,4 +317,5 @@ function renderStory() {
             '<div class="wb-dropdown-body"><div class="story-container">' + r.html + '</div></div></details>';
     });
     root.innerHTML = out;
+    updateTabAlerts();
 }

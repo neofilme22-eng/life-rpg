@@ -24,8 +24,8 @@
                 closeMobileMenu();
 
                 if (tabId === 'tab-stats') renderStats();
-                if (tabId === 'tab-trophies') renderTrophies();
-                if (tabId === 'tab-bosses') renderBosses();
+                if (tabId === 'tab-trophies') { renderTrophies(); markTrophiesSeen(); }
+                if (tabId === 'tab-bosses') { renderBosses(); markBossesSeen(); }
                 if (tabId === 'tab-bestiary') renderBestiary();
                 if (tabId === 'tab-battles') renderBattlesTab();
                 if (tabId === 'tab-shop') renderShop();
@@ -49,6 +49,7 @@
                 }
 
                 updatePet();
+                updateTabAlerts();
             }
 
             // ============================================================

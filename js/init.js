@@ -107,6 +107,7 @@
                                     setTimeout(function () {
                                         checkAndUnlockTrophies();
                                         checkStoryUnlocks();
+                                        updateTabAlerts();
                                     }, 500);
 
                                     setTimeout(function () {

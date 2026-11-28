@@ -216,11 +216,7 @@ function surpriseFmt(ms) {
 }
 
 function updateSurpriseAlert() {
-    var on = !!(player.surprise && player.surprise.active);
-    var nodes = document.querySelectorAll('[onclick*="tab-events"]');
-    for (var i = 0; i < nodes.length; i++) {
-        if (on) nodes[i].classList.add('has-alert'); else nodes[i].classList.remove('has-alert');
-    }
+    updateTabAlerts();
 }
 
 function renderSurprise() {

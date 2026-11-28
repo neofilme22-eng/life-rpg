@@ -87,6 +87,7 @@ function renderContacts() {
 
     if (!list.length) {
         el.innerHTML = '<div class="event-empty">Tu libreta está vacía. Agregá a alguien con quien quieras mantener el contacto.</div>';
+        if (typeof updateTabAlerts === 'function') updateTabAlerts();
         return;
     }
 
@@ -116,6 +117,7 @@ function renderContacts() {
             '</div></div>';
     });
     el.innerHTML = html;
+    if (typeof updateTabAlerts === 'function') updateTabAlerts();
 }
 
 function contactFormFill(c) {
